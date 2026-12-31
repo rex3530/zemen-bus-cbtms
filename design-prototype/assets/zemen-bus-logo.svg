@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="220" viewBox="0 0 760 220" role="img" aria-labelledby="title desc">
+  <title id="title">Zemen Bus</title>
+  <desc id="desc">Green Zemen Bus wordmark with a white coach inside a rounded green emblem.</desc>
+  <defs>
+    <linearGradient id="green" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#087b48"/>
+      <stop offset="1" stop-color="#075534"/>
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="200" height="200" rx="48" fill="url(#green)"/>
+  <path d="M38 154 Q101 129 181 144 L181 152 Q105 140 38 166Z" fill="#7cdb9d"/>
+  <path d="M56 80 Q56 65 73 62 Q118 55 155 65 Q170 69 172 83 L177 119 Q178 132 164 135 L66 135 Q53 134 53 122Z" fill="#fff"/>
+  <path d="M65 80 Q65 73 76 72 Q116 66 151 75 Q159 77 160 85 L162 99 L64 99Z" fill="#09633e"/>
+  <path d="M89 71 L89 100 M113 70 L113 100 M137 73 L137 100" stroke="#fff" stroke-width="4"/>
+  <path d="M64 111 H161" stroke="#0b784a" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="75" cy="132" r="11" fill="#06492e" stroke="#fff" stroke-width="4"/>
+  <circle cx="151" cy="132" r="11" fill="#06492e" stroke="#fff" stroke-width="4"/>
+  <text x="240" y="115" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="86" letter-spacing="-4" fill="#075534">Zemen Bus</text>
+  <path d="M245 136 H675" stroke="#159653" stroke-width="5" stroke-linecap="round"/>
+  <text x="245" y="173" font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="20" letter-spacing="2.3" fill="#286347">BUS TRANSPORTATION</text>
+</svg>

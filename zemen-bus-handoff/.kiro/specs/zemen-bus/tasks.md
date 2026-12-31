@@ -1,0 +1,45 @@
+# Zemen Bus implementation tasks
+
+Implement in order. Mark each task complete only after its acceptance checks pass.
+
+- [ ] 1. Initialize the Next.js, TypeScript and Tailwind application.
+  - Add the Zemen Bus logo and green-and-white design tokens.
+  - Establish public, passenger and staff layouts and language dictionaries.
+  - Verify the app builds and layouts work on mobile and desktop.
+- [ ] 2. Create versioned Supabase database migrations.
+  - Implement branches, stations, profiles, staff, fleet, routes, schedules, trips, bookings, ticket items, allocations, payments and supporting tables from the blueprint.
+  - Add sample data for development and verify relationships and active seat uniqueness.
+- [ ] 3. Implement accounts and business dashboards.
+  - Support passenger registration and staff roles.
+  - Verify branch managers see their own branch and administrators see all branches.
+- [ ] 4. Build operations screens.
+  - Manage buses, maintenance, drivers, routes, recurring schedules and dated trips.
+  - Verify maintenance and overlapping assignments prevent invalid trips.
+- [ ] 5. Build booking and pricing.
+  - Implement trip search, seat selection, family bookings and round trips.
+  - Implement one-hour holds, configurable fares and child discounts.
+  - Test simultaneous seat requests and expired holds.
+- [ ] 6. Implement manual payments and tickets.
+  - Add cash records, transfer submissions and finance verification.
+  - Generate downloadable PDF tickets with QR references and email delivery.
+  - Verify no ticket is confirmed before payment approval.
+- [ ] 7. Implement boarding, refunds and transfers.
+  - Add inspector scanning, manual driver status and duplicate boarding checks.
+  - Implement per-leg cancellation and disruption offers with passenger decisions.
+  - Test refund calculations and company-paid replacement fare differences.
+- [ ] 8. Implement luggage and branch administration.
+  - Add weighing, tags and excess fees.
+  - Add expenses, approvals, shifts, attendance and cash reconciliation.
+- [ ] 9. Implement reporting and notifications.
+  - Add date-range reports and PDF and Excel exports.
+  - Schedule reminder emails and send delay and cancellation notices.
+  - Verify translated screens and report totals.
+- [ ] 10. Implement limited offline terminal operation.
+  - Allocate 10 seats per trip to designated terminals and download manifests.
+  - Record offline cash sales and boarding events locally.
+  - Synchronize once per event and reconcile before releasing unused allocations.
+  - Test disconnection, repeated sync, bus changes and cancelled trips.
+- [ ] 11. Complete release verification.
+  - Run end-to-end booking, refund, disruption and offline scenarios.
+  - Document setup, required service configuration, unresolved policies and deployment to Vercel and Supabase.
+  - Obtain business decisions on the launch items in design.md before enabling those policies.
